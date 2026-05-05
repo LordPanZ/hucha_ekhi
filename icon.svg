@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Background -->
+  <rect width="512" height="512" rx="110" fill="#FF6B35"/>
+  <!-- Coin circle -->
+  <circle cx="256" cy="246" r="168" fill="#FFD166"/>
+  <circle cx="256" cy="246" r="138" fill="#FFC03D"/>
+  <!-- E for Ekhi -->
+  <text x="256" y="308" text-anchor="middle"
+    font-family="Arial Black, Helvetica Neue, sans-serif"
+    font-weight="900" font-size="172" fill="#FF6B35">E</text>
+  <!-- Coin slot on top -->
+  <rect x="220" y="64" width="72" height="18" rx="9" fill="#E85A2A"/>
+</svg>
